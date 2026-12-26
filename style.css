@@ -21,6 +21,13 @@ header a,footer a{color:#fff}
 .hero img{width:100%;max-width:1200px;margin:0 auto}
 .shots{list-style:none;margin:1.5rem 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .shots img{border-radius:8px;border:1px solid var(--border)}
+.trailer{display:block}
+.trailer .frame{display:block;position:relative}
+.trailer img{width:100%;border-radius:8px;border:1px solid var(--border)}
+.trailer .caption{display:block;margin-top:.5rem}
+.play{position:absolute;top:50%;left:50%;width:80px;height:80px;margin:-40px 0 0 -40px;border-radius:50%;background:rgba(7,26,32,.85);border:3px solid #fff}
+.play::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-38%,-50%);border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+.trailer:hover .play{background:#0b6374}
 footer{margin-top:2.5rem;padding:1.25rem 0;font-size:.95rem}
 footer a{margin-right:1rem}
 footer p{margin:.5rem 0 0}
